@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="14dp" android:background="#171717">
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="МОЙ РАЦИОН" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="14sp"/>
+ <TextView android:id="@+id/widgetCalories" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 ккал" android:textColor="#65D99A" android:textStyle="bold" android:textSize="28sp" android:layout_marginTop="8dp"/>
+ <TextView android:id="@+id/widgetTarget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="из 2300 ккал" android:textColor="#BBBBBB" android:textSize="12sp"/>
+ <ProgressBar android:id="@+id/widgetProgress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="8dp" android:max="2300" android:progress="0" android:progressTint="#65D99A" android:progressBackgroundTint="#555555"/>
+ <TextView android:id="@+id/widgetMacros" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Б 0 г   Ж 0 г   У 0 г" android:textColor="#DDDDDD" android:textSize="13sp" android:layout_marginTop="10dp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Нажми, чтобы открыть дневник" android:textColor="#999999" android:textSize="11sp" android:layout_marginTop="8dp"/>
+</LinearLayout>
